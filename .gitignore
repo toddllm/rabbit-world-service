@@ -1,0 +1,12 @@
+bin/
+*.exe
+*.test
+*.out
+vendor/
+go.work
+.DS_Store
+.idea/
+.vscode/
+.env
+*.log
+/tmp/
